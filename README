@@ -1,0 +1,36 @@
+# 🌡️ Advanced Temperature Converter
+
+A modern, interactive temperature converter built using HTML, CSS, and JavaScript.  
+It converts between **Celsius**, **Fahrenheit**, and **Kelvin**, with real-time detection, dark mode, and conversion history.
+
+---
+
+
+### ⚙️ Features
+- Convert between Celsius (°C), Fahrenheit (°F), and Kelvin (K)
+- Auto-detects unit when input includes C/F/K (e.g., `100F`, `25C`, `300K`)
+- Dark / Light mode toggle 🌙☀️
+- Keeps a live conversion history
+- Reset button clears input and history
+- Responsive, clean UI with gradient background
+
+---
+
+### 🧠 How to Use
+1. Enter a temperature (e.g., `100`, `32F`, or `300K`)
+2. Choose the unit or let it auto-detect
+3. Click **Convert**
+4. View results instantly below, plus previous conversions
+5. Toggle between light/dark mode using the 🌙 button
+6. Click **Reset** to start fresh
+
+---
+
+### 💻 Technologies Used
+- **HTML5** for structure  
+- **CSS3** for styling and transitions  
+- **JavaScript (Vanilla)** for logic and interactivity  
+
+---
+
+### 📂 Files Included
